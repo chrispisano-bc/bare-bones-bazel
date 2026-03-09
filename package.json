@@ -1,0 +1,16 @@
+{
+  "name": "bare-bones-bazel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "reproduce": "node scripts/reproduce.js"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.14.0",
+    "google-auth-library": "^10.6.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
